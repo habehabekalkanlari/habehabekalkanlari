@@ -1,16 +1,36 @@
-## Hi there 👋
+# 🛡️ Emrah Yalçın | Ethical Hacker & AI Developer
 
-<!--
-**habehabekalkanlari/habehabekalkanlari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> İzinsiz tarama yapmam. Önce imzalı Yetki Belgesi + Scope of Work alırım, sonra tararım.
+> No unauthorized scans. Signed authorization first, then test.
 
-Here are some ideas to get you started:
+![Pentest](https://img.shields.io/badge/Pentest-Ethical-green)
+![AI](https://img.shields.io/badge/AI-Powered-blue)
+![Status](https://img.shields.io/badge/Open_to_Work-Freelance-orange)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 👋 Hakkımda / About Me
+
+- 🔒 **Freelance Etik Sızma Testi (Pentest)** yapıyorum
+- 🤖 AI destekli güvenlik denetimi: Otomatik tarama + AI yorumlama + Elle doğrulama + Kanıtlı rapor
+- 💻 CachyOS / Linux üzerinde çalışıyorum, kendi lab'ım **ARTEX** ile test ediyorum
+- 🎛️ Projeler: **Yaren** (AI Asistan + 3D Mascot), **SoundGitOnline** (DJ / Sound Platformu)
+- 📍 İstanbul, Türkiye
+
+---
+
+### 🧰 Alet Çantam / My Toolkit
+
+| Alan | Aletler |
+| :--- | :--- |
+| **Secret Scan** | Gitleaks |
+| **Vuln Scan** | Trivy |
+| **Web Pentest** | OWASP ZAP |
+| **Traffic Analysis** | mitmproxy |
+| **AI Red Team** | Promptfoo |
+| **Automation** | ARTEX (Kendi Lab'ım) |
+| **AI** | Claude Opus 5.5, DeepSeek, Ergo, GLM |
+
+---
+
+### 🔍 Nasıl Çalışıyorum? / How I Work
