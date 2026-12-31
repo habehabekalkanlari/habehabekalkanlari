@@ -13,7 +13,7 @@
 
 - 🔒 **Freelance Etik Sızma Testi (Pentest)** yapıyorum
 - 🤖 AI destekli güvenlik denetimi: Otomatik tarama + AI yorumlama + Elle doğrulama + Kanıtlı rapor
-- 💻 CachyOS / Linux üzerinde çalışıyorum, kendi lab'ım **ARTEX** ile test ediyorum
+- 💻 Omarchy  / Linux üzerinde çalışıyorum, kendi lab'ım **ARTEX** ile test ediyorum
 - 🎛️ Projeler: **Yaren** (AI Asistan + 3D Mascot), **SoundGitOnline** (DJ / Sound Platformu)
 - 📍 İstanbul, Türkiye
 
