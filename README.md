@@ -44,7 +44,7 @@
 
 ## Sertifikalar / Certifications
 
-[[Elements of AI](https://img.shields.io/badge/ELEMENTS%20OF%20AI-UNIVERSITY%20OF%20HELSINKI-003580?style=for-the-badge)](#) [[Ethics of AI](https://img.shields.io/badge/ETHICS%20OF%20AI-UNIVERSITY%20OF%20HELSINKI-003580?style=for-the-badge)](https://certificates.mooc.fi/validate/4o3kg779md6) [[Google AI Educator](https://img.shields.io/badge/GOOGLE%20AI-EDUCATOR-34A853?style=for-the-badge)](#) [[EU AI Act](https://img.shields.io/badge/EU%20AI%20ACT-FUNDAMENTALS%20%7C%20100%25-003399?style=for-the-badge)](https://www.regulation-ai.eu/en/verify/?id=AI-2026-17401917) [[Certified AI Product Manager](https://img.shields.io/badge/CERTIFIED%20AI%20PRODUCT%20MANAGER-100%25%20%7C%20TOP%202%25-B8860B?style=for-the-badge)](https://scienceofapps.com/certification/verify)
+[![Elements of AI](https://img.shields.io/badge/ELEMENTS%20OF%20AI-UNIVERSITY%20OF%20HELSINKI-003580?style=for-the-badge)](#) [![Ethics of AI](https://img.shields.io/badge/ETHICS%20OF%20AI-UNIVERSITY%20OF%20HELSINKI-003580?style=for-the-badge)](https://certificates.mooc.fi/validate/4o3kg779md6) [![Google AI Educator](https://img.shields.io/badge/GOOGLE%20AI-EDUCATOR-34A853?style=for-the-badge)](#) [![EU AI Act](https://img.shields.io/badge/EU%20AI%20ACT-FUNDAMENTALS%20%7C%20100%25-003399?style=for-the-badge)](https://www.regulation-ai.eu/en/verify/?id=AI-2026-17401917) [![Certified AI Product Manager](https://img.shields.io/badge/CERTIFIED%20AI%20PRODUCT%20MANAGER-100%25%20%7C%20TOP%202%25-B8860B?style=for-the-badge)](https://scienceofapps.com/certification/verify)
 
 - **Elements of AI** — University of Helsinki
 - **Ethics of AI** — University of Helsinki · [Verify](https://certificates.mooc.fi/validate/4o3kg779md6)
