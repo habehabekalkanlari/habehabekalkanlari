@@ -46,3 +46,8 @@
 
 - **Elements of AI** — University of Helsinki / MinnaLearn (2 ECTS, Dec 2026) · [Verify](https://certificates.mooc.fi/validate/e3rrygk2ezk)
 - **Google AI Educator Series** — Google for Education (Dec 2026) · [Verify](https://edu.google.accredible.com/3b317d4c-6762-418a-a276-a2510a3a68f1#acc.QEPWHO0J)
+- ## Sertifikalar / Certificates
+
+[![EU AI Act Fundamentals](https://img.shields.io/badge/EU%20AI%20Act-Fundamentals%20%7C%20100%25-0A66C2?style=for-the-badge)](https://www.regulation-ai.eu/en/verify/?id=AI-2026-17401917)
+
+- **EU AI Act Fundamentals** — Regulation AI · 31 Dec 2026 · Score: 100% · [Verify](https://www.regulation-ai.eu/en/verify/?id=AI-2026-17401917)
