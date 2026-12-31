@@ -34,3 +34,9 @@
 ---
 
 ### 🔍 Nasıl Çalışıyorum? / How I Work
+
+
+## Certifications
+
+- **Elements of AI** — University of Helsinki / MinnaLearn (2 ECTS, Dec 2026) · [Verify](https://certificates.mooc.fi/validate/e3rrygk2ezk)
+- **Google AI Educator Series** — Google for Education (Dec 2026) · [Verify](https://edu.google.accredible.com/3b317d4c-6762-418a-a276-a2510a3a68f1#acc.QEPWHO0J)
