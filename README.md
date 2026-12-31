@@ -35,6 +35,12 @@
 
 ### 🔍 Nasıl Çalışıyorum? / How I Work
 
+- **Önce yerelde, sonra bulutta:** Mümkünse kendi makinemde, açık kaynak ve ücretsiz araçlarla çalışırım. / Local first, open source first.
+- **Küçük adım, hızlı doğrulama:** Büyük işi parçalarım, her parçayı testle ve gerçek çıktıyla doğrularım. / Small steps, verified with tests and real output.
+- **Ajanlarla ekip gibi:** Araştırmacı, kodcu, testçi ve eleştirmen rollerini ayırırım; son kararı ben veririm. / I split agent roles: researcher, coder, tester, critic. Final call is mine.
+- **Güvenlik baştan:** Bağımlılıkları tararım, anahtarları koda gömmem, gizli veriyi dışarı göndermem. / Security first: dependency scans, no hardcoded secrets, no private data leaving the machine.
+- **Kanıt isterim:** "Çalışıyor" demek yetmez; log, test sonucu veya ekran görüntüsü isterim. / Show me proof: logs, test results, or a screenshot.
+
 
 ## Certifications
 
