@@ -44,10 +44,16 @@
 
 ## Sertifikalar / Certifications
 
-[![Elements of AI](https://img.shields.io/badge/ELEMENTS%20OF%20AI-UNIVERSITY%20OF%20HELSINKI-003580?style=for-the-badge)](#) [![Ethics of AI](https://img.shields.io/badge/ETHICS%20OF%20AI-UNIVERSITY%20OF%20HELSINKI-003580?style=for-the-badge)](https://certificates.mooc.fi/validate/4o3kg779md6) [![Google AI Educator](https://img.shields.io/badge/GOOGLE%20AI-EDUCATOR-34A853?style=for-the-badge)](#) [![EU AI Act](https://img.shields.io/badge/EU%20AI%20ACT-FUNDAMENTALS%20%7C%20100%25-003399?style=for-the-badge)](https://www.regulation-ai.eu/en/verify/?id=AI-2026-17401917) [![Certified AI Product Manager](https://img.shields.io/badge/CERTIFIED%20AI%20PRODUCT%20MANAGER-100%25%20%7C%20TOP%202%25-B8860B?style=for-the-badge)](https://scienceofapps.com/certification/verify)
+![Elements of AI](https://img.shields.io/badge/ELEMENTS%20OF%20AI-UNIVERSITY%20OF%20HELSINKI-0B5FFF?style=for-the-badge)
+[![Ethics of AI](https://img.shields.io/badge/ETHICS%20OF%20AI-UNIVERSITY%20OF%20HELSINKI-0B5FFF?style=for-the-badge)](https://certificates.mooc.fi/validate/4o3kg779md6)
+![Google AI Educator](https://img.shields.io/badge/GOOGLE%20AI-EDUCATOR-00C853?style=for-the-badge)
+![EU AI Act](https://img.shields.io/badge/EU%20AI%20ACT-FUNDAMENTALS%20%7C%20100%25-0B5FFF?style=for-the-badge)
+[![Certified AI Product Manager](https://img.shields.io/badge/CERTIFIED%20AI%20PRODUCT%20MANAGER-100%25%20%7C%20TOP%202%25-F59E0B?style=for-the-badge)](https://scienceofapps.com/certification/verify)
+[![ISO/IEC 42001](https://img.shields.io/badge/ISO%2FIEC%2042001-AI%20MANAGEMENT%20SYSTEMS%20%7C%20100%25%20%7C%20TOP%201%25-1F4E79?style=for-the-badge)](https://scienceofapps.com/certification/verify)
 
 - **Elements of AI** — University of Helsinki
 - **Ethics of AI** — University of Helsinki · [Verify](https://certificates.mooc.fi/validate/4o3kg779md6)
 - **Google AI Educator Series** — Google
-- **EU AI Act Fundamentals** — Regulation AI · 31 Dec 2026 · Score: 100% · Credential: `AI-2026-17401917` · [Verify](https://www.regulation-ai.eu/en/verify/?id=AI-2026-17401917)
+- **EU AI Act Fundamentals** — Regulation AI · 31 Dec 2026 · Score: 100% · Credential: `AI-2026-17401917`
 - **Certified AI Product Manager** — Science of Apps · 31 Dec 2026 · Score: 100% (Top 2%) · Credential: `SOA-AIPM-UVSX-YFLE` · [Verify](https://scienceofapps.com/certification/verify)
+- **ISO/IEC 42001 AI Management Systems** — Science of Apps · 31 Dec 2026 · Score: 100% (Top 1%) · Credential: `SOA-I42K-NUYD-GVRB` · [Verify](https://scienceofapps.com/certification/verify)
