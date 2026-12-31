@@ -46,7 +46,7 @@
 
 ## Sertifikalar / Certifications
 
-[[Elements of AI](https://img.shields.io/badge/Elements%20of%20AI-University%20of%20Helsinki-002F6C?style=for-the-badge)](#) [[Ethics of AI](https://img.shields.io/badge/Ethics%20of%20AI-University%20of%20Helsinki-005EB8?style=for-the-badge)](https://certificates.mooc.fi/validate/4o3kg779md6) [[Google AI Educator](https://img.shields.io/badge/Google%20AI-Educator%20Series-34A853?style=for-the-badge)](#) [[EU AI Act Fundamentals](https://img.shields.io/badge/EU%20AI%20Act-Fundamentals%20%7C%20100%25-0A66C2?style=for-the-badge)](https://www.regulation-ai.eu/en/verify/?id=AI-2026-17401917)
+[![Elements of AI](https://img.shields.io/badge/Elements%20of%20AI-University%20of%20Helsinki-002F6C?style=for-the-badge)](#) [![Ethics of AI](https://img.shields.io/badge/Ethics%20of%20AI-University%20of%20Helsinki-005EB8?style=for-the-badge)](https://certificates.mooc.fi/validate/4o3kg779md6) [![Google AI Educator](https://img.shields.io/badge/Google%20AI-Educator%20Series-34A853?style=for-the-badge)](#) [![EU AI Act Fundamentals](https://img.shields.io/badge/EU%20AI%20Act-Fundamentals%20%7C%20100%25-0A66C2?style=for-the-badge)](https://www.regulation-ai.eu/en/verify/?id=AI-2026-17401917)
 
 - **Elements of AI** — University of Helsinki / MinnaLearn (2 ECTS, Dec 2026)
 - **Ethics of AI** — University of Helsinki (2 ECTS, 31 Dec 2026) · [Verify](https://certificates.mooc.fi/validate/4o3kg779md6)
